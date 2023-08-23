@@ -1,5 +1,3 @@
-# Symbols
-
 ## Bone
 **Common ● 1 Coin**
 
