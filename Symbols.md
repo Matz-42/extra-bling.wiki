@@ -22,7 +22,7 @@ Destroys adjacent _Banana_, _Cherry_, _Coconut_, _Coconut Half_, _Orange_, _Peac
 ## Caterpillar
 **Uncommon ● 1 Coin**
 
-Destroys adjacent _Flower_. Gives 24 coins for each _Flower_ destroyed. Transforms into _[[Cocoon|Symbols#Cocoon]]_ after destroying 3 _Flower_.
+Destroys adjacent _Flower_. Gives 24 coins for each _Flower_ destroyed. Transforms into _[[Cocoon|Symbols#cocoon]]_ after destroying 3 _Flower_.
 
 **Is an animal with a _Spirit_.**
 
@@ -36,35 +36,35 @@ Has a 15% chance to act like _Wildcard_, or a 100% chance when adjacent to _Pira
 ## Pot of Gold
 **Uncommon ● 2 Coins**
 
-Removes adjacent _Coin_ and store them inside this symbol. Starts with 3 _Coin_ stored and can store up to 10. Adds all stored _Coin_ when destroyed and gives 5 coins for each one added. Gives 10x more coins when directly below _[[Rainbow|Symbols#Rainbow]]_.
+Removes adjacent _Coin_ and store them inside this symbol. Starts with 3 _Coin_ stored and can store up to 10. Adds all stored _Coin_ when destroyed and gives 5 coins for each one added. Gives 10x more coins when directly below _[[Rainbow|Symbols#rainbow]]_.
 
 **Is destroyed by _Hooligan_ and _Pirate_ and is affected by _Looting Glove_ and _Mobius Strip_.**
 
 ## Skeleton
 **Uncommon ● 0 Coin**
 
-Destroys itself after 8 spins. Adds 3 _[[Bone|Symbols#Bone]]_ when destroyed. Destroys adjacent _Milk_. Permanently gives 2 coins and lasts for 8 extra spins for each _Milk_ destroyed.
+Destroys itself after 8 spins. Adds 3 _[[Bone|Symbols#bone]]_ when destroyed. Destroys adjacent _Milk_. Permanently gives 2 coins and lasts for 8 extra spins for each _Milk_ destroyed.
 
 **Is affected by _Witch_ and _Dark Humor_, is liked by _Dog_ and has a _Spirit_.**
 
 ## Student
 **Uncommon ● 1 Coin**
 
-Transforms into _Robin Hood_, _Geologist_, _Beastmaster_, _Card Shark_, _Chef_, _Dame_, _Diver_, _Farmer_, _Mrs. Fruit_, _Witch_, _[[Antiques Curator|Symbols#Antiques Curator]]_, _Bartender_, _Comedian_, _Joker_ or _[[Engineer|Symbols#Engineer]]_ after giving coins 12 times.
+Transforms into _Robin Hood_, _Geologist_, _Beastmaster_, _Card Shark_, _Chef_, _Dame_, _Diver_, _Farmer_, _Mrs. Fruit_, _Witch_, _[[Antiques Curator|Symbols#antiques-curator]]_, _Bartender_, _Comedian_, _Joker_ or _[[Engineer|Symbols#engineer]]_ after giving coins 12 times.
 
 **Is a human with a _Spirit_ and is liked by _Dog_.**
 
 ## Antiques Curator
 **Rare ● 2 Coins**
 
-Adjacent _Matryoshka Doll_ (all versions), _Anchor_, _Key_, _Urn_, _Big Urn_, _Magic Key_, _[[Pot of Gold|Symbols#Pot of Gold]]_, _Tomb_, _Golden Egg_ and _Highlander_ give 2x more coins.
+Adjacent _Matryoshka Doll_ (all versions), _Anchor_, _Key_, _Urn_, _Big Urn_, _Magic Key_, _[[Pot of Gold|Symbols#pot-of-gold]]_, _Tomb_, _Golden Egg_ and _Highlander_ give 2x more coins.
 
 **Is a human with a _Spirit_ and is liked by _Dog_.**
 
 ## Engineer
 **Rare ● 3 Coins**
 
-Adjacent _Light Bulb_, _[[Blender|Symbols#Blender]]_ and _[[Recycling Machine|Symbols#Recycling Machine]]_ give 2x more coins and gain 2 extra uses.
+Adjacent _Light Bulb_, _[[Blender|Symbols#blender]]_ and _[[Recycling Machine|Symbols#recycling-machine]]_ give 2x more coins and gain 2 extra uses.
 
 **Is a human with a _Spirit_ and is liked by _Dog_.**
 
@@ -95,11 +95,11 @@ Has a 5% chance of adding _Golden Egg_. Has a 1% chance of adding _Diamond_.
 ## Scarecrow
 **Very Rare ● 3 Coins**
 
-Adjacent _Seed_, _Void Fruit_, _Flower_, _Pear_, _Banana_, _Cherry_, _Coconut_, _Orange_, _Peach_, _Apple_, _Strawberry_ and _Watermelon_ give 1 more coin. Removes adjacent _Magpie_, _Chick_, _Goose_, _Owl_, _[[Parrot|Symbols#Parrot]]_ and _Crow_. Permanently increase the bonus given to adjacent symbols 1 coin for each symbol removed.
+Adjacent _Seed_, _Void Fruit_, _Flower_, _Pear_, _Banana_, _Cherry_, _Coconut_, _Orange_, _Peach_, _Apple_, _Strawberry_ and _Watermelon_ give 1 more coin. Removes adjacent _Magpie_, _Chick_, _Goose_, _Owl_, _[[Parrot|Symbols#parrot]]_ and _Crow_. Permanently increase the bonus given to adjacent symbols 1 coin for each symbol removed.
 
 **Is affected by _Farmer_.**
 
 ## Cocoon
 **No rarity ● 0 Coin**
 
-Has a 8% chance to transform into _[[Butterfly|Symbols#Butterfly]]_.
+Has a 8% chance to transform into _[[Butterfly|Symbols#butterfly]]_.
