@@ -11,7 +11,7 @@ _Cherry_ give 5x more coins when in the topmost row.
 ## Orange Pepper
 **Common**
 
-Gives 3 coins if you have no symbols with a base value of more than 2 coins.
+Gives 3 coins if there are no symbols with a base value of 3 coins or more.
 
 **Is a pepper.**
 
@@ -28,7 +28,7 @@ _Light Bulb_, _[[Blender|Symbols#blender]]_ and _[[Recycling Machine|Symbols#rec
 ## Paperwork
 **Uncommon**
 
-Gives 1 coin for each _Adoption Papers_, _Tax Evasion_, _Treasure Map_, _Wanted Poster_, _Zaroff's Contract_, _Anthropology Degree_, _Devil's Deal_ and _[[Old Photograph|Items#old-photograph]]_ you have atleast 1 of.
+Gives 1 coin for each _Adoption Papers_, _5th Ace_, _[[Red Chalk|Items#red-chalk]]_, _Tax Evasion_, _The Tortoise and the Hare_, _Treasure Map_, _Wanted Poster_, _Zaroff's Contract_, _Anthropology Degree_, _Devil's Deal_, _Mobius Strip_ and _[[Old Photograph|Items#old-photograph]]_ you have at least 1 of.
 
 ## Thieves' Guild
 **Uncommon**
