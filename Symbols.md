@@ -3,7 +3,7 @@
 
 Adjacent _Dog_, _Wolf_ and _Eldritch Creature_ give 2x more coins. Destroys itself after making other symbols give additional coins 3 times.
 
-**Is affected by _Witch_.**
+**Is affected by _Witch_ and _Dark Humor_.**
 
 ## Snake
 **Common ● 1 Coin**
@@ -27,9 +27,9 @@ Destroys adjacent _Flower_. Gives 24 coins for each _Flower_ destroyed. Transfor
 ## Parrot
 **Uncommon ● 1 Coin**
 
-Has a 15% chance to act like _Wildcard_, or a 100% chance when adjacent to _Pirate_.
+Has a 15% chance to act like _Wildcard_. This effect always happen when adjacent to _Pirate_.
 
-**Is an animal and a bird with a _Spirit_.**
+**Is affected by _Comedian_ and is an animal and a bird with a _Spirit_.**
 
 ## Pot of Gold
 **Uncommon ● 2 Coins**
@@ -48,14 +48,14 @@ Destroys itself after 8 spins. Adds 3 _[[Bone|Symbols#bone]]_ when destroyed. De
 ## Student
 **Uncommon ● 1 Coin**
 
-Transforms into _Robin Hood_, _Geologist_, _Beastmaster_, _Card Shark_, _Chef_, _Dame_, _Diver_, _Farmer_, _Mrs. Fruit_, _Witch_, _[[Antiques Curator|Symbols#antiques-curator]]_, _Bartender_, _Comedian_, _Joker_ or _[[Engineer|Symbols#engineer]]_ after giving coins 12 times.
+Transforms into _Robin Hood_, _Beastmaster_, _Chef_, _Dame_, _Diver_, _Farmer_, _Geologist_, _Mrs. Fruit_, _Witch_, _[[Antiques Curator|Symbols#antiques-curator]]_, _Bartender_, _Card Shark_, _Comedian_, _[[Engineer|Symbols#engineer]]_ or _Joker_ after giving coins 12 times.
 
 **Is a human with a _Spirit_ and is liked by _Dog_.**
 
 ## Antiques Curator
 **Rare ● 2 Coins**
 
-Adjacent _Matryoshka Doll_ (all versions), _Anchor_, _Key_, _Urn_, _Big Urn_, _Magic Key_, _[[Pot of Gold|Symbols#pot-of-gold]]_, _Tomb_, _Golden Egg_ and _Highlander_ give 2x more coins.
+Adjacent _Key_, _Matryoshka Doll_ (all versions), _Anchor_, _Urn_, _Big Urn_, _Magic Key_, _[[Pot of Gold|Symbols#pot-of-gold]]_, _Tomb_, _Golden Egg_ and _Highlander_ give 2x more coins.
 
 **Is a human with a _Spirit_ and is liked by _Dog_.**
 
@@ -69,7 +69,7 @@ Adjacent _Light Bulb_, _[[Blender|Symbols#blender]]_ and _[[Recycling Machine|Sy
 ## Rainbow
 **Rare ● 3 Coins**
 
-Adjacent _Bubble_ and _Rain_ act like _Wildcard_ and give 2x more coins. Affects non-adjacent symbols as well if you have _Clear Sky_.
+Adjacent _Bubble_ and _Rain_ act like _Wildcard_ and give 2x more coins. Affects non-adjacent symbols as well with _Clear Sky_.
 
 ## Recycling Machine
 **Rare ● 2 Coins**
